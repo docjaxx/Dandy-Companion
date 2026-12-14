@@ -1,0 +1,10 @@
+PySide6_Essentials==6.8.3
+av==16.1.0
+numpy==2.2.6
+pillow==13.0.0
+pyaudiowpatch==0.2.12.9
+pystray==0.19.5
+sherpa_onnx==1.12.39
+sherpa_onnx_core==1.12.39
+shiboken6==6.8.3
+six==1.17.0

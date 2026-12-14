@@ -1,0 +1,2 @@
+# Optional exact phrase replacements. Use the Dictionary tab to save personal rules.
+# Example: git hub => GitHub
